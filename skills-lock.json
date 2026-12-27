@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "deep-summary": {
+      "commit": "0504c5d6f7b6f18a4f82606eecad1eddb4d2ad5c",
+      "computedHash": "6c128d56f2b1a817cc5506c610bbcaaf6c370b69f77d56cefe3c1bff5793b670",
+      "skillPath": ".agents/skills/deep-summary/SKILL.md",
+      "source": "m4t1t0/agent-harness",
+      "sourceType": "github"
+    },
+    "ingest-book": {
+      "commit": "0504c5d6f7b6f18a4f82606eecad1eddb4d2ad5c",
+      "computedHash": "82220701a4c4de76fc6e1f5de3499b6e8434beeea28c406478a805ea974b1664",
+      "skillPath": ".agents/skills/ingest-book/SKILL.md",
+      "source": "m4t1t0/agent-harness",
+      "sourceType": "github"
+    },
+    "summarize": {
+      "commit": "0504c5d6f7b6f18a4f82606eecad1eddb4d2ad5c",
+      "computedHash": "8ca1d3c8cb7c57f69c2f1da56325b193492b8beadee27c94aad3ec8ceef9abd1",
+      "skillPath": ".agents/skills/summarize/SKILL.md",
+      "source": "m4t1t0/agent-harness",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

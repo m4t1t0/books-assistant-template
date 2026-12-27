@@ -39,8 +39,9 @@ topics and cross-links. The core capabilities:
 
 ## Agent Compatibility
 
-This workspace runs on OpenCode: skills are plain Markdown in `skills/*/SKILL.md`,
-mirrored via symlink into `.opencode/skills/`.
+This workspace runs on OpenCode. Skills live in `.agents/skills/`, installed from the
+[agent-harness](https://github.com/m4t1t0/agent-harness) repo with `npx skills add m4t1t0/agent-harness`
+(update with `npx skills update`; the committed `skills-lock.json` restores them in fresh clones).
 
 ## Me
 
@@ -51,4 +52,4 @@ mirrored via symlink into `.opencode/skills/`.
 - **sources/** — raw PDFs awaiting ingest
 - **fulltext/** — converted Markdown of ingested books (kept forever)
 - **exports/** — generated artifacts (deep-summary Markdown + PDFs)
-- **skills/** — ingest-book, summarize, and deep-summary capabilities
+- **skills** — installed in `.agents/skills/` (deep-summary, ingest-book, summarize), sourced from agent-harness

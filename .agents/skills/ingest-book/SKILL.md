@@ -1,5 +1,5 @@
 ---
-name: Ingest Book
+name: ingest-book
 description: Ingest a PDF book from sources/ into the library — convert to Markdown, distill into a wiki page, wire cross-links, update the catalog, delete the PDF
 ---
 

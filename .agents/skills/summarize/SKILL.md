@@ -1,5 +1,5 @@
 ---
-name: Summarize
+name: summarize
 description: Summarize a single book from the library, or synthesize a topic across all ingested books, citing sources inline
 ---
 

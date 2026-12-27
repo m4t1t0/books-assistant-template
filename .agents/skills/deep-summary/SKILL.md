@@ -1,5 +1,5 @@
 ---
-name: Deep Summary
+name: deep-summary
 description: Produce an in-depth study-summary PDF of an ingested book for frequent re-checking — one-paragraph thesis, expanded key ideas, one page per chapter, extended evidence, extended library connections
 ---
 
